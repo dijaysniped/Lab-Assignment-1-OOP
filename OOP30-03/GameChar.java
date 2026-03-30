@@ -1,12 +1,14 @@
 public class GameChar {
-    private String name;
-    private int health;
+    protected String name;
+    protected int health;
 
     public GameChar(String name, int health) {
         this.name = name;
         this.health = health;
     }
 
+    
+//functional methods
     public void attack() {
         System.out.println( name+ "is attacking!");
     }
@@ -15,6 +17,8 @@ public class GameChar {
         System.out.println(name + "is defending!");
     }
 
+
+//core methods
     public void display(){
         System.out.println("Name: " + name);
         System.out.println("Health: " + health);
